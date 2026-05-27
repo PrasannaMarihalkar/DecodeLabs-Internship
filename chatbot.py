@@ -1,6 +1,4 @@
-# DecodeLabs Project 1
-# Rule-Based AI Chatbot
-# Beginner-friendly but polished version
+
 
 def normalize_text(text):
     """
@@ -16,7 +14,7 @@ def get_response(user_input):
     This is rule-based AI, not machine learning.
     """
 
-    # Exit commands
+    #
     if user_input in {"bye", "exit", "quit", "stop"}:
         return "exit", "Bot: Goodbye! Have a great day."
 
